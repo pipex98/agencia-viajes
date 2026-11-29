@@ -194,7 +194,7 @@ Intercepta las solicitudes de MediatR para validar y registrar datos.
 
 Guarda los eventos de dominio en una bandeja de salida para despues procesarlos.
 
-## 6. Dependency Injection
+### 6. Dependency Injection
 
 Desacopla las dependencias y facilitar la prueba unitaria de los componentes.
 
